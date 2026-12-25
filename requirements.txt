@@ -1,0 +1,7 @@
+# 当前清洗与统计两段不依赖第三方库。
+# 后续接模型与 Agent 时再放开注释：
+# pandas>=2.2
+# torch>=2.6
+# transformers>=4.45
+# scikit-learn>=1.5
+# openai>=1.50

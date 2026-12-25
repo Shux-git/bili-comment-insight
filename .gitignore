@@ -1,0 +1,22 @@
+# data
+data/raw/*.csv
+data/processed/*.csv
+!data/raw/comments_raw_sample.csv
+
+# output
+output/*.md
+output/*.csv
+output/*.png
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# env / editor
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
