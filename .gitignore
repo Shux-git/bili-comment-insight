@@ -20,3 +20,9 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# local portable MySQL instance (data directory, logs, credentials)
+.local/
+
+# model weights (copy from NLP course project before running sentiment_backfill.py)
+models/*.pth

@@ -1,7 +1,8 @@
-# 当前清洗与统计两段不依赖第三方库。
-# 后续接模型与 Agent 时再放开注释：
-# pandas>=2.2
-# torch>=2.6
-# transformers>=4.45
-# scikit-learn>=1.5
-# openai>=1.50
+# 清洗、统计、公开接口采集：只用 Python 标准库
+# 情感回填（src/nlp/sentiment_backfill.py）需要：
+jieba>=0.42
+pandas>=2.2
+numpy>=1.26
+# CPU 版 torch 建议单独装：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
